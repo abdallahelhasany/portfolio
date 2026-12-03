@@ -4,6 +4,8 @@ e=html.escape
 P=json.load(open('projects.json'))
 os.makedirs('site/ar',exist_ok=True)
 EMAIL="abdallahel7asany@gmail.com";PHONE="+20 102 732 7960"
+IG="https://www.instagram.com/abdallahelhasany_/";IGH="abdallahelhasany_"
+REELS=json.load(open("reels.json"))
 LI="https://www.linkedin.com/in/abdallahel7asany";GH="https://github.com/abdallahelhasany"
 
 # ---------- Arabic helpers: wrap Latin runs in bdi, Arabic-Indic digits outside them
@@ -116,7 +118,7 @@ def build(L):
         f'<div class="sheet" id="sheet">{s}<a class="lang" href="{other}" data-lang="{"en" if R else "ar"}" lang="{"en" if R else "ar"}" style="font-size:22px;margin-top:14px">{t["switch"]}</a><small>{X(POS[L])}</small></div><div class="curtain" aria-hidden="true"></div><div class="cur" aria-hidden="true"></div>')
     def foot():
         return (f'<footer class="dark cta"><p class="eyebrow">{t["cta_eb"]}</p><a class="big" href="mailto:{EMAIL}" style="margin-top:22px">{X(t["cta"])}</a>'
-        f'<div class="ftr"><span>{NAME[L]}</span><ul><li><a href="mailto:{EMAIL}">{EMAIL}</a></li><li><a href="{LI}" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="{GH}" target="_blank" rel="noopener">GitHub</a></li></ul></div></footer>'
+        f'<div class="ftr"><span>{NAME[L]}</span><ul><li><a href="mailto:{EMAIL}">{EMAIL}</a></li><li><a href="{LI}" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="{GH}" target="_blank" rel="noopener">GitHub</a></li><li><a href="{IG}" target="_blank" rel="noopener">{"إنستجرام" if R else "Instagram"}</a></li></ul></div></footer>'
         f'<script src="{pre}js/gsap.min.js"></script><script src="{pre}js/ScrollTrigger.min.js"></script><script src="{pre}js/main.js"></script></body></html>')
     def ph(eb,h1,lede): return f'<section class="ph"><p class="eyebrow fade">{eb}</p><h1 data-split>{X(h1)}</h1><p class="fade">{X(lede)}</p></section>'
     def w(name,body): open(('site/ar/' if R else 'site/')+name+'.html','w').write(body)
@@ -132,6 +134,13 @@ def build(L):
     chl=''.join(f'<li><a href="systems.html#c{i+1}"><span>{t["chapters"][i]}</span><em>{num(sum(1 for p in P if p["group"]==g)).lstrip("٠0") or num(0)}</em></a></li>' for i,g in enumerate(groups))
     marq=''.join(f'<span>{w_}</span>' for w_ in ["PHP","Laravel","REST APIs","Sanctum","RBAC","MySQL","Redis","Next.js","React","Docker","Nginx","Cloudflare","n8n"])
     arrow="&#8598;" if R else "&#8599;"
+    def reels_sec():
+        if R: eb,h,sub,btn,play,by,close,openig="المحتوى","التقنية، <em>أمام الكاميرا.</em>","فيديوهات قصيرة بالعربي عن البرمجة والذكاء الاصطناعي وبناء المنتجات.","تابعني على إنستجرام","تشغيل","من Electro","إغلاق","افتح على إنستجرام"
+        else: eb,h,sub,btn,play,by,close,openig="Content","Tech, <em>on camera.</em>","Short videos in Arabic on software, AI and building products.","Follow on Instagram","Play","From Electro","Close","Open on Instagram"
+        cards=''.join(f'<button class="reel" type="button" data-reel="{e(r["url"])}" aria-label="{play}: {e(r["title"])}"><span class="rthumb"><img src="{pre}{r["thumb"]}" alt="" loading="lazy" width="360" height="640"><span class="rplay" aria-hidden="true"></span></span><span class="rcap" dir="rtl" lang="ar">{e(r["title"])}</span>'+(f'<span class="rby">{by}</span>' if r.get("by") else '')+'</button>' for r in REELS)
+        return (f'<section class="sec reels" id="content"><div class="sec-h"><div><p class="eyebrow fade">{eb}</p><h2 data-split>{h}</h2><p class="rsub fade">{sub}</p></div><a class="btn fade" href="{IG}" target="_blank" rel="noopener">{btn} <span aria-hidden="true">{arrow}</span></a></div>'
+         f'<div class="rrow" role="list">{cards}</div></section>'
+         f'<div class="rbox" id="rbox" hidden role="dialog" aria-modal="true" aria-label="Instagram"><div class="rin"><button class="rclose" type="button" aria-label="{close}">&times;</button><iframe title="Instagram" allow="autoplay; encrypted-media; fullscreen" allowfullscreen loading="lazy"></iframe><a class="ropen" href="{IG}" target="_blank" rel="noopener">{openig} <span aria-hidden="true">{arrow}</span></a></div></div>')
     home=head(0)+f'''<div class="intro" aria-hidden="true"><div><span class="n">{NAME[L]}</span><span class="bar"></span></div></div>
 {hdr("index.html")}<main id="main">
 <section class="hero"><div class="glow" aria-hidden="true"></div><p class="eyebrow fade">{X(POS[L])}</p>
@@ -142,7 +151,7 @@ def build(L):
 <section class="sec"><div class="sec-h"><h2 data-split>{t["selwork"]}</h2><a class="btn fade" href="work.html">{t["allcases"]} <span aria-hidden="true">{arrow}</span></a></div>
 <div class="featwrap"><div class="feat">{feat}</div><div class="peek" aria-hidden="true"><img src="{pre}flag/beam-d.webp" alt="" width="1440" height="900"></div></div></section>
 <section class="dark sec"><div class="depth"><div class="big" data-count="30" aria-label="30">{ar("30") if R else "30"}</div><div><p class="fade">{X(t["depth"])}</p><a class="btn fade" href="systems.html">{t["seethirty"]} <span aria-hidden="true">{arrow}</span></a></div></div>
-<ul class="chapters">{chl}</ul></section></main>'''+foot()
+<ul class="chapters">{chl}</ul></section>{reels_sec()}</main>'''+foot()
     w('index',home)
     # work
     cases=''
@@ -189,7 +198,7 @@ def build(L):
     w('about',about)
     contact=head(4)+hdr("contact.html")+f'''<main id="main">{ph(t["c_eb"],t["c_h1"],t["c_lede"])}
 <section class="ct"><a class="mail fade" href="mailto:{EMAIL}" dir="ltr">{EMAIL}</a>
-<div class="grid"><div class="fade"><b>{t["phone"]}</b><a href="tel:+201027327960" dir="ltr">{PHONE}</a></div><div class="fade"><b>{t["loc"]}</b><span>{t["locv"]}</span></div><div class="fade"><b>LinkedIn</b><a href="{LI}" target="_blank" rel="noopener" dir="ltr">linkedin.com/in/abdallahel7asany</a></div><div class="fade"><b>GitHub</b><a href="{GH}" target="_blank" rel="noopener" dir="ltr">github.com/abdallahelhasany</a></div></div></section></main>'''+foot()
+<div class="grid"><div class="fade"><b>{t["phone"]}</b><a href="tel:+201027327960" dir="ltr">{PHONE}</a></div><div class="fade"><b>{t["loc"]}</b><span>{t["locv"]}</span></div><div class="fade"><b>LinkedIn</b><a href="{LI}" target="_blank" rel="noopener" dir="ltr">linkedin.com/in/abdallahel7asany</a></div><div class="fade"><b>GitHub</b><a href="{GH}" target="_blank" rel="noopener" dir="ltr">github.com/abdallahelhasany</a></div><div class="fade"><b>{"إنستجرام" if R else "Instagram"}</b><a href="{IG}" target="_blank" rel="noopener" dir="ltr">instagram.com/{IGH}</a></div></div></section></main>'''+foot()
     w('contact',contact)
 build('en');build('ar')
 print('built')

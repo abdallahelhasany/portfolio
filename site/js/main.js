@@ -149,3 +149,13 @@ window.addEventListener('load',function(){ScrollTrigger.refresh()});
 window.__ok=1;
 boot();
 })();
+
+(function(){var box=document.getElementById('rbox');if(!box)return;var fr=box.querySelector('iframe'),last=null;
+function emb(u){var m=u.match(/\/(?:reel|p)\/([^\/?]+)/);return 'https://www.instagram.com/reel/'+m[1]+'/embed/'}
+function open(b){last=b;box.querySelector('.ropen').href=b.getAttribute('data-reel');fr.src=emb(b.getAttribute('data-reel'));box.hidden=false;document.documentElement.style.overflow='hidden';box.querySelector('.rclose').focus()}
+function close(){box.hidden=true;fr.src='about:blank';document.documentElement.style.overflow='';if(last)last.focus()}
+document.querySelectorAll('.reel').forEach(function(b){b.addEventListener('click',function(){open(b)})});
+box.querySelector('.rclose').addEventListener('click',close);
+box.addEventListener('click',function(e){if(e.target===box)close()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!box.hidden)close()});
+})();
