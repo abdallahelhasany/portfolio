@@ -1,5 +1,5 @@
 {
-  "name": "shot",
+  "name": "v2",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -10,6 +10,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "gsap": "^3.15.1",
     "puppeteer-core": "^26.0.0"
   }
 }

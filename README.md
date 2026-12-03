@@ -1,9 +1,10 @@
-# Laravel work showcase
+# Abdallah Elhasany | عبدالله الحسني, portfolio
 
-One static page presenting 30 Laravel projects, grouped by the business problem each solves. Screenshots are captured from the live deployments.
+Multi-page static site (home, work, systems, about, contact). GSAP + ScrollTrigger, no build step for the site itself.
 
-- `site/` the deployable static site (no build step)
-- `projects.json` the 30 entries (copy, stack, URL, demo login)
-- `build.py` converts `shots-raw/*.jpg` to `site/shots/*.webp` and writes `site/index.html`
-- `tools/cap.js` captures screenshots from the live demos; `tools/page.js` screenshots the finished page
-- `check.sh` checks that each demo is up and serves its stylesheet
+- `site/` deployable site
+- `build.py` generates the HTML pages and converts `shots/*.jpg` (live-demo screenshots of the 30 systems) to webp
+- `projects.json` the 30 systems (copy, stack, URL, demo login)
+- `tools/cap.js` captures the 30 screenshots from the live demos, `tools/flag.js` the four flagship products
+- `check.sh` checks every demo is up and serves its stylesheet; `check.js` screenshots every page at desktop and 390 wide
+Content facts come from the CV; do not add metrics or clients that are not on it.
