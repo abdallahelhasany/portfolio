@@ -135,6 +135,7 @@ def build(L):
     marq=''.join(f'<span>{w_}</span>' for w_ in ["PHP","Laravel","REST APIs","Sanctum","RBAC","MySQL","Redis","Next.js","React","Docker","Nginx","Cloudflare","n8n"])
     arrow="&#8598;" if R else "&#8599;"
     def reels_sec():
+        if not REELS: return ''
         if R: eb,h,sub,btn,play,by,close,openig="المحتوى","التقنية، <em>أمام الكاميرا.</em>","فيديوهات قصيرة بالعربي عن البرمجة والذكاء الاصطناعي وبناء المنتجات.","تابعني على إنستجرام","تشغيل","من Electro","إغلاق","افتح على إنستجرام"
         else: eb,h,sub,btn,play,by,close,openig="Content","Tech, <em>on camera.</em>","Short videos in Arabic on software, AI and building products.","Follow on Instagram","Play","From Electro","Close","Open on Instagram"
         cards=''.join(f'<button class="reel" type="button" data-reel="{e(r["url"])}" aria-label="{play}: {e(r["title"])}"><span class="rthumb"><img src="{pre}{r["thumb"]}" alt="" loading="lazy" width="360" height="640"><span class="rplay" aria-hidden="true"></span></span><span class="rcap" dir="rtl" lang="ar">{e(r["title"])}</span>'+(f'<span class="rby">{by}</span>' if r.get("by") else '')+'</button>' for r in REELS)

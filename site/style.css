@@ -308,3 +308,4 @@ html[lang=ar] .rby{font-family:var(--ar);letter-spacing:0;text-transform:none;fo
 .ropen{color:var(--bg);font-size:14px;letter-spacing:.04em;text-decoration:none;text-align:center}
 .ropen:hover{color:var(--sage)}
 @media(max-width:700px){.reel{flex-basis:44vw}.rcap{font-size:16px}}
+.rcap{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
