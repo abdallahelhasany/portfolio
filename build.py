@@ -2,12 +2,7 @@ import json,os,html,re
 from PIL import Image
 e=html.escape
 P=json.load(open('projects.json'))
-os.makedirs('site/shots',exist_ok=True);os.makedirs('site/ar',exist_ok=True)
-have={}
-for p in P:
-    f=f"shots/{p['slug']}.jpg"
-    if os.path.exists(f):
-        Image.open(f).convert('RGB').resize((1280,800),Image.LANCZOS).save(f"site/shots/{p['slug']}.webp",'WEBP',quality=80,method=6);have[p['slug']]=1
+os.makedirs('site/ar',exist_ok=True)
 EMAIL="abdallahel7asany@gmail.com";PHONE="+20 102 732 7960"
 LI="https://www.linkedin.com/in/abdallahel7asany";GH="https://github.com/abdallahelhasany"
 
@@ -140,7 +135,7 @@ def build(L):
 <div class="marq" aria-hidden="true"><div class="t">{marq}</div></div>
 <section class="dark stmt"><p class="eyebrow">{t["profile"]}</p><p>{X(t["stmt"])}</p></section>
 <section class="sec"><div class="sec-h"><h2 data-split>{t["selwork"]}</h2><a class="btn fade" href="work.html">{t["allcases"]} <span aria-hidden="true">{arrow}</span></a></div>
-<div class="feat">{feat}<div class="peek" aria-hidden="true"><img src="{pre}flag/beam-d.webp" alt="" width="1440" height="900"></div></div></section>
+<div class="featwrap"><div class="feat">{feat}</div><div class="peek" aria-hidden="true"><img src="{pre}flag/beam-d.webp" alt="" width="1440" height="900"></div></div></section>
 <section class="dark sec"><div class="depth"><div class="big" data-count="30" aria-label="30">{ar("30") if R else "30"}</div><div><p class="fade">{X(t["depth"])}</p><a class="btn fade" href="systems.html">{t["seethirty"]} <span aria-hidden="true">{arrow}</span></a></div></div>
 <ul class="chapters">{chl}</ul></section></main>'''+foot()
     w('index',home)
@@ -167,7 +162,8 @@ def build(L):
         m={'production-readiness-kit':t['nolog']}
         return f'<dt>{t["demo"]}</dt><dd>{m.get(p["slug"],t["shown"])}</dd>'
     def proj(p):
-        img=(f'<img src="{pre}shots/{p["slug"]}.webp" width="1280" height="800" loading="lazy" alt="{e(p["title"])}">' if p['slug'] in have else f'<div class="pending" aria-hidden="true"><span>{num(p["n"])}</span></div>')
+        gi=groups.index(p['group'])+1
+        img=(f'<div class="cover g{gi}" aria-hidden="true"><span class="c-top"><i>{num(p["n"])}</i><b>{t["chapters"][gi-1]}</b></span><span class="c-name" dir="ltr">{e(p["title"])}</span><span class="c-stack" dir="ltr">{e(" · ".join(p["stack"]))}</span></div>')
         prob=ar(PROB_AR[p['n']-1]) if R else e(p['problem'])
         stk=' / '.join(e(s) for s in p['stack'])
         return f'''<article class="proj" id="{p['slug']}"><header><span class="num">{num(p['n'])}</span><h3 dir="ltr">{e(p['title'])}</h3></header>
@@ -191,4 +187,4 @@ def build(L):
 <div class="grid"><div class="fade"><b>{t["phone"]}</b><a href="tel:+201027327960" dir="ltr">{PHONE}</a></div><div class="fade"><b>{t["loc"]}</b><span>{t["locv"]}</span></div><div class="fade"><b>LinkedIn</b><a href="{LI}" target="_blank" rel="noopener" dir="ltr">linkedin.com/in/abdallahel7asany</a></div><div class="fade"><b>GitHub</b><a href="{GH}" target="_blank" rel="noopener" dir="ltr">github.com/abdallahelhasany</a></div></div></section></main>'''+foot()
     w('contact',contact)
 build('en');build('ar')
-print('built',len(have),'system shots')
+print('built')

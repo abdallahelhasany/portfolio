@@ -118,7 +118,7 @@ window.addEventListener('pageshow',function(e){if(e.persisted){gsap.set(curtain,
 
 /* menu */
 var mb=document.querySelector('.menu'),sheet=document.querySelector('.sheet');
-if(mb&&sheet){mb.addEventListener('click',function(){var o=sheet.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.textContent=o?mb.getAttribute('data-close'):mb.getAttribute('data-open')})}
+if(mb&&sheet){mb.addEventListener('click',function(){var o=sheet.classList.toggle('open');mb.setAttribute('aria-expanded',o);document.querySelector('.hdr').classList.toggle('open',o);mb.textContent=o?mb.getAttribute('data-close'):mb.getAttribute('data-open')})}
 
 /* cursor, glow, peek */
 if(fine){
@@ -137,16 +137,14 @@ if(fine){
   }
   var peek=document.querySelector('.peek');
   if(peek){
-    var img=peek.querySelector('img'),px=gsap.quickTo(peek,'x',{duration:.6,ease:'power3'}),py=gsap.quickTo(peek,'y',{duration:.6,ease:'power3'});
+    var img=peek.querySelector('img');
     $('.feat a').forEach(function(a){
-      a.addEventListener('mouseenter',function(){img.src=a.getAttribute('data-img');gsap.to(peek,{opacity:1,scale:1,duration:.5,ease:'power3.out'})});
-      a.addEventListener('mouseleave',function(){gsap.to(peek,{opacity:0,duration:.3})});
-      a.addEventListener('mousemove',function(e){px(e.clientX+36);py(e.clientY-120)});
+      a.addEventListener('mouseenter',function(){var n=a.getAttribute('data-img');if(img.getAttribute('src')===n)return;gsap.to(img,{opacity:0,duration:.18,onComplete:function(){img.src=n;gsap.to(img,{opacity:1,duration:.35})}})});
     });
   }
 }else{var g=document.querySelector('.glow');if(g)gsap.set(g,{x:innerWidth*.7,y:innerHeight*.35})}
 
-var hd=document.querySelector('.hdr'),ly=0;ScrollTrigger.create({start:0,end:'max',onUpdate:function(self){var y=self.scroll();if(y>140&&y>ly+4)hd.classList.add('hide');else if(y<ly-4||y<140)hd.classList.remove('hide');ly=y}});
+var hd=document.querySelector('.hdr'),ly=0;ScrollTrigger.create({start:0,end:'max',onUpdate:function(self){var y=self.scroll();hd.classList.toggle('solid',y>8);if(y>140&&y>ly+4)hd.classList.add('hide');else if(y<ly-4||y<140)hd.classList.remove('hide');ly=y}});
 window.addEventListener('load',function(){ScrollTrigger.refresh()});
 window.__ok=1;
 boot();
