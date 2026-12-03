@@ -1,0 +1,506 @@
+[
+ {
+  "n": 1,
+  "group": "Workflow and approvals",
+  "slug": "mini-workflow-engine",
+  "title": "Flowdesk",
+  "problem": "Requests move only along transitions the business has defined, and every move is logged, so nobody can skip a step or rewrite history.",
+  "stack": [
+   "Laravel 13",
+   "PHP 8.3",
+   "SQLite demo",
+   "MySQL-ready"
+  ],
+  "url": "https://mini-workflow-engine-kappa.vercel.app",
+  "repo": "https://github.com/abdallahelhasany/mini-workflow-engine",
+  "email": "admin@example.com",
+  "pw": "password"
+ },
+ {
+  "n": 2,
+  "group": "Workflow and approvals",
+  "slug": "client-onboarding-workflow",
+  "title": "Client Onboarding",
+  "problem": "Turns a signed client into a tracked six-stage pipeline with owners, dependencies and overdue flags, so nothing stalls after the contract.",
+  "stack": [
+   "Laravel 13",
+   "PHP 8.3",
+   "SQLite demo",
+   "MySQL-ready"
+  ],
+  "url": "https://client-onboarding-workflow-self.vercel.app",
+  "repo": "https://github.com/abdallahelhasany/client-onboarding-workflow",
+  "email": "sara@example.com",
+  "pw": "password"
+ },
+ {
+  "n": 3,
+  "group": "Workflow and approvals",
+  "slug": "approval-review-portal",
+  "title": "Approval Portal",
+  "problem": "Expenses, leave and purchases walk an ordered approval chain one approver at a time, with versions, delegation and a full timeline.",
+  "stack": [
+   "Laravel 13",
+   "PHP 8.3",
+   "SQLite demo",
+   "MySQL-ready"
+  ],
+  "url": "https://approval-review-portal.vercel.app",
+  "repo": "https://github.com/abdallahelhasany/approval-review-portal",
+  "email": "admin@approvals.test",
+  "pw": "password"
+ },
+ {
+  "n": 4,
+  "group": "Workflow and approvals",
+  "slug": "nl-to-workflow-draft",
+  "title": "Workflow Drafts",
+  "problem": "Staff describe a process in plain Arabic or English and get an editable, previewable, saved workflow instead of a blank form builder.",
+  "stack": [
+   "Laravel 13",
+   "PHP 8.3",
+   "SQLite demo",
+   "Arabic / English"
+  ],
+  "url": "https://nl-to-workflow-draft-abdallah-elhasanys-projects.vercel.app",
+  "repo": "https://github.com/abdallahelhasany/nl-to-workflow-draft",
+  "email": "demo@workflow.test",
+  "pw": "password"
+ },
+ {
+  "n": 5,
+  "group": "Workflow and approvals",
+  "slug": "business-process-simulator",
+  "title": "Process Simulator",
+  "problem": "Shows where a process piles up before money is spent on it: simulate cases, find the bottleneck, compare a what-if with an extra analyst.",
+  "stack": [
+   "Laravel 13",
+   "PHP 8.3",
+   "SQLite demo",
+   "MySQL-ready"
+  ],
+  "url": "https://business-process-simulator.vercel.app",
+  "repo": "https://github.com/abdallahelhasany/business-process-simulator",
+  "email": "demo@example.com",
+  "pw": "password"
+ },
+ {
+  "n": 6,
+  "group": "Access, tenancy and trust",
+  "slug": "multi-tenant-saas-starter",
+  "title": "Harbor",
+  "problem": "A SaaS foundation where each company sees only its own data, with per-organisation roles and invitations.",
+  "stack": [
+   "Laravel",
+   "SQLite demo",
+   "MySQL-ready",
+   "Arabic docs"
+  ],
+  "url": "https://multi-tenant-saas-starter-abdallah-elhasanys-projects.vercel.app",
+  "repo": "https://github.com/abdallahelhasany/multi-tenant-saas-starter",
+  "email": "layla@harbor.test",
+  "pw": "password"
+ },
+ {
+  "n": 7,
+  "group": "Access, tenancy and trust",
+  "slug": "laravel-authorization-lab",
+  "title": "Authorization Lab",
+  "problem": "Explains every allow and deny decision across roles, attributes, ownership and context, so access rules can be audited by a non-developer.",
+  "stack": [
+   "Laravel",
+   "SQLite demo",
+   "RBAC + ABAC"
+  ],
+  "url": "https://laravel-authorization-lab-abdallah-elhasanys-projects.vercel.app",
+  "repo": "https://github.com/abdallahelhasany/laravel-authorization-lab",
+  "email": "aisha@example.com",
+  "pw": "password"
+ },
+ {
+  "n": 8,
+  "group": "Access, tenancy and trust",
+  "slug": "audit-log-package",
+  "title": "Audit Log",
+  "problem": "A tamper-evident record of who changed what and when, with old and new values and a hash chain that exposes edits to the history.",
+  "stack": [
+   "Laravel 12 demo",
+   "Composer package",
+   "Hash chain"
+  ],
+  "url": "https://audit-log-package-abdallah-elhasanys-projects.vercel.app",
+  "repo": "https://github.com/abdallahelhasany/audit-log-package",
+  "email": null,
+  "pw": null
+ },
+ {
+  "n": 9,
+  "group": "Access, tenancy and trust",
+  "slug": "secure-file-vault",
+  "title": "Secure File Vault",
+  "problem": "Private documents with per-file permissions and expiring share links that carry download limits and passphrases, all access logged.",
+  "stack": [
+   "Laravel 13",
+   "PHP 8.3",
+   "SQLite demo",
+   "MySQL-ready"
+  ],
+  "url": "https://secure-file-vault-xi.vercel.app",
+  "repo": "https://github.com/abdallahelhasany/secure-file-vault",
+  "email": "admin@vault.test",
+  "pw": "password"
+ },
+ {
+  "n": 10,
+  "group": "Access, tenancy and trust",
+  "slug": "feature-flags-service",
+  "title": "Feature Flags",
+  "problem": "Ship code dark, release to a percentage or one tenant, and stop a bad release with a kill switch, with every change audited.",
+  "stack": [
+   "Laravel 13",
+   "SQLite demo",
+   "Audited"
+  ],
+  "url": "https://feature-flags-service-abdallah-elhasanys-projects.vercel.app",
+  "repo": "https://github.com/abdallahelhasany/feature-flags-service",
+  "email": "admin@flags.test",
+  "pw": "password"
+ },
+ {
+  "n": 11,
+  "group": "Revenue and sales operations",
+  "slug": "crm-lead-assignment",
+  "title": "Lead Assignment",
+  "problem": "Routes every inbound lead to the right rep by ordered rules, caps and availability, escalates when the first-contact SLA is missed, and explains each decision.",
+  "stack": [
+   "Laravel 13",
+   "PHP 8.3",
+   "SQLite demo",
+   "MySQL-ready"
+  ],
+  "url": "https://crm-lead-assignment.vercel.app",
+  "repo": "https://github.com/abdallahelhasany/crm-lead-assignment",
+  "email": "mona@example.com",
+  "pw": "password"
+ },
+ {
+  "n": 12,
+  "group": "Revenue and sales operations",
+  "slug": "invoice-subscription-engine",
+  "title": "Billing Engine",
+  "problem": "Plans, trials, proration, idempotent invoicing and dunning, so recurring revenue is billed once, correctly, and chased when it fails.",
+  "stack": [
+   "Laravel 13",
+   "PHP 8.3",
+   "MySQL and SQLite",
+   "Simulated payments"
+  ],
+  "url": "https://invoice-subscription-engine-abdallah-elhasanys-projects.vercel.app",
+  "repo": "https://github.com/abdallahelhasany/invoice-subscription-engine",
+  "email": "admin@billing.test",
+  "pw": "password"
+ },
+ {
+  "n": 13,
+  "group": "Revenue and sales operations",
+  "slug": "campaign-kpi-alert",
+  "title": "Campaign KPI Alerts",
+  "problem": "Watches ad spend, cost per lead and return against limits and raises one deduplicated alert, with a recovery notice when it clears.",
+  "stack": [
+   "Laravel 13",
+   "PHP 8.3",
+   "SQLite demo"
+  ],
+  "url": "https://campaign-kpi-alert.vercel.app",
+  "repo": "https://github.com/abdallahelhasany/campaign-kpi-alert",
+  "email": "admin@kpi.test",
+  "pw": "password"
+ },
+ {
+  "n": 14,
+  "group": "Revenue and sales operations",
+  "slug": "duplicate-lead-detector",
+  "title": "Duplicate Lead Detector",
+  "problem": "Finds the same customer entered twice, including Arabic and English company names and differently written phones, and merges with an audit trail.",
+  "stack": [
+   "Laravel 13",
+   "PHP 8.3",
+   "SQLite demo",
+   "Arabic / English"
+  ],
+  "url": "https://duplicate-lead-detector-abdallah-elhasanys-projects.vercel.app",
+  "repo": "https://github.com/abdallahelhasany/duplicate-lead-detector",
+  "email": "admin@example.test",
+  "pw": "password"
+ },
+ {
+  "n": 15,
+  "group": "Revenue and sales operations",
+  "slug": "inventory-reservation",
+  "title": "Inventory Reservation",
+  "problem": "Holds stock during checkout so the last unit cannot be sold twice, then releases it on expiry or commits it on payment.",
+  "stack": [
+   "Laravel 13",
+   "PHP 8.3",
+   "SQLite demo",
+   "MySQL-ready"
+  ],
+  "url": "https://inventory-reservation-nu.vercel.app",
+  "repo": "https://github.com/abdallahelhasany/inventory-reservation",
+  "email": "admin@inventory.test",
+  "pw": "password"
+ },
+ {
+  "n": 16,
+  "group": "Intake and integrations",
+  "slug": "import-export-center",
+  "title": "Import / Export Center",
+  "problem": "Lets staff load large CSV and Excel files with column mapping, row-level error reports and a run that resumes after failure.",
+  "stack": [
+   "Laravel 13",
+   "PHP 8.3",
+   "SQLite demo",
+   "MySQL-ready"
+  ],
+  "url": "https://import-export-center.vercel.app",
+  "repo": "https://github.com/abdallahelhasany/import-export-center",
+  "email": "admin@example.test",
+  "pw": "password"
+ },
+ {
+  "n": 17,
+  "group": "Intake and integrations",
+  "slug": "spreadsheet-api-sync",
+  "title": "Sheet and API Sync",
+  "problem": "Keeps a spreadsheet and a system of record in step in both directions, surfaces conflicts and never deletes by accident.",
+  "stack": [
+   "Laravel 13",
+   "PHP 8.3",
+   "SQLite demo",
+   "Blade"
+  ],
+  "url": "https://spreadsheet-api-sync.vercel.app",
+  "repo": "https://github.com/abdallahelhasany/spreadsheet-api-sync",
+  "email": "admin@sync.test",
+  "pw": "password"
+ },
+ {
+  "n": 18,
+  "group": "Intake and integrations",
+  "slug": "idempotent-webhook-receiver",
+  "title": "Webhook Receiver",
+  "problem": "Accepts provider webhooks safely: verified signature, processed exactly once, retried with backoff, dead-lettered and replayable.",
+  "stack": [
+   "Laravel 13",
+   "PHP 8.3",
+   "SQLite demo",
+   "HMAC"
+  ],
+  "url": "https://idempotent-webhook-receiver-abdallah-elhasanys-projects.vercel.app",
+  "repo": "https://github.com/abdallahelhasany/idempotent-webhook-receiver",
+  "email": "admin@example.com",
+  "pw": "password"
+ },
+ {
+  "n": 19,
+  "group": "Intake and integrations",
+  "slug": "api-rate-limiter-abuse-monitor",
+  "title": "Rate Limiter",
+  "problem": "Protects an API with per-plan, per-endpoint limits and a correct 429 contract, and shows operators who is consuming or abusing it.",
+  "stack": [
+   "Laravel 13",
+   "SQLite / PostgreSQL / MySQL",
+   "Operator dashboard"
+  ],
+  "url": "https://api-rate-limiter-abuse-monitor-abdallah-elhasanys-projects.vercel.app",
+  "repo": "https://github.com/abdallahelhasany/api-rate-limiter-abuse-monitor",
+  "email": "admin@example.com",
+  "pw": "password"
+ },
+ {
+  "n": 20,
+  "group": "Intake and integrations",
+  "slug": "qr-attendance",
+  "title": "QR Attendance",
+  "problem": "Records class attendance by rotating signed QR codes, once per student, with late detection and a log of every rejected scan.",
+  "stack": [
+   "Laravel 13",
+   "PHP 8.3",
+   "SQLite demo"
+  ],
+  "url": "https://qr-attendance-silk-omega.vercel.app",
+  "repo": "https://github.com/abdallahelhasany/qr-attendance",
+  "email": "teacher@qrattendance.test",
+  "pw": "password"
+ },
+ {
+  "n": 21,
+  "group": "Service and knowledge",
+  "slug": "tiny-helpdesk-sla",
+  "title": "Helpdesk with SLA",
+  "problem": "Tracks first-response and resolution clocks in working hours, warns before a breach and alerts when one happens.",
+  "stack": [
+   "Laravel 13",
+   "PHP 8.3",
+   "SQLite demo",
+   "MySQL-ready"
+  ],
+  "url": "https://tiny-helpdesk-sla.vercel.app",
+  "repo": "https://github.com/abdallahelhasany/tiny-helpdesk-sla",
+  "email": "admin@helpdesk.test",
+  "pw": "helpdesk-demo"
+ },
+ {
+  "n": 22,
+  "group": "Service and knowledge",
+  "slug": "ai-support-assistant",
+  "title": "Support Assistant",
+  "problem": "Answers customers only from the company knowledge base, cites its sources, scores confidence and opens a ticket instead of guessing.",
+  "stack": [
+   "Laravel 13",
+   "PHP 8.3",
+   "SQLite demo",
+   "Pluggable model driver"
+  ],
+  "url": "https://ai-support-assistant-abdallah-elhasanys-projects.vercel.app",
+  "repo": "https://github.com/abdallahelhasany/ai-support-assistant",
+  "email": "admin@harborhosting.test",
+  "pw": "demo-password"
+ },
+ {
+  "n": 23,
+  "group": "Service and knowledge",
+  "slug": "knowledge-base-search",
+  "title": "Knowledge Search",
+  "problem": "Search that lands on the exact paragraph: ranked results, highlighted snippets and citations that open the article at the passage.",
+  "stack": [
+   "Laravel 13",
+   "PHP 8.3",
+   "SQLite demo",
+   "BM25-style ranking"
+  ],
+  "url": "https://knowledge-base-search-abdallah-elhasanys-projects.vercel.app",
+  "repo": "https://github.com/abdallahelhasany/knowledge-base-search",
+  "email": "sara@example.test",
+  "pw": "password"
+ },
+ {
+  "n": 24,
+  "group": "Service and knowledge",
+  "slug": "ai-ticket-classifier",
+  "title": "Ticket Classifier",
+  "problem": "Sorts incoming tickets by category, priority and team with a confidence score, queues doubtful ones for review and learns from corrections.",
+  "stack": [
+   "Laravel 13",
+   "PHP 8.3",
+   "SQLite demo",
+   "MySQL-ready"
+  ],
+  "url": "https://ai-ticket-classifier-abdallah-elhasanys-projects.vercel.app",
+  "repo": "https://github.com/abdallahelhasany/ai-ticket-classifier",
+  "email": "admin@example.test",
+  "pw": "password"
+ },
+ {
+  "n": 25,
+  "group": "Service and knowledge",
+  "slug": "meeting-action-extractor",
+  "title": "Meeting Actions",
+  "problem": "Turns a transcript into action items with owners and due dates, decisions and open questions, each tied to the line it came from.",
+  "stack": [
+   "Laravel 13",
+   "PHP 8.3",
+   "SQLite demo",
+   "Vite"
+  ],
+  "url": "https://meeting-action-extractor-abdallah-elhasanys-projects.vercel.app",
+  "repo": "https://github.com/abdallahelhasany/meeting-action-extractor",
+  "email": "demo@example.com",
+  "pw": "password"
+ },
+ {
+  "n": 26,
+  "group": "Reliability and engineering quality",
+  "slug": "production-readiness-kit",
+  "title": "Production Readiness Kit",
+  "problem": "Scores an app out of 100 against fifteen real checks, adds a health endpoint and verified backups, and can gate a deploy in CI.",
+  "stack": [
+   "Laravel package",
+   "PHP 8.3",
+   "Composer",
+   "CI-ready"
+  ],
+  "url": "https://production-readiness-kit.vercel.app",
+  "repo": "https://github.com/abdallahelhasany/production-readiness-kit",
+  "email": null,
+  "pw": null
+ },
+ {
+  "n": 27,
+  "group": "Reliability and engineering quality",
+  "slug": "mini-observability-platform",
+  "title": "Mini Observability",
+  "problem": "Groups application errors into issues, tracks p50, p95 and error rate per endpoint and alerts on thresholds, self-hosted.",
+  "stack": [
+   "Laravel 13",
+   "PHP 8.3",
+   "SQLite demo",
+   "MySQL-ready"
+  ],
+  "url": "https://mini-observability-platform-abdallah-elhasanys-projects.vercel.app",
+  "repo": "https://github.com/abdallahelhasany/mini-observability-platform",
+  "email": "admin@example.test",
+  "pw": null
+ },
+ {
+  "n": 28,
+  "group": "Reliability and engineering quality",
+  "slug": "scheduled-jobs-dashboard",
+  "title": "Scheduled Jobs",
+  "problem": "Shows what the scheduler ran, how long it took, who is failing repeatedly and what never ran at all, with run-now for admins.",
+  "stack": [
+   "Laravel 13",
+   "PHP 8.3",
+   "SQLite demo",
+   "MySQL-ready"
+  ],
+  "url": "https://scheduled-jobs-dashboard-psi.vercel.app",
+  "repo": "https://github.com/abdallahelhasany/scheduled-jobs-dashboard",
+  "email": "admin@example.test",
+  "pw": "password"
+ },
+ {
+  "n": 29,
+  "group": "Reliability and engineering quality",
+  "slug": "llm-cost-quality-dashboard",
+  "title": "LLM Cost and Quality",
+  "problem": "Accounts for every model call, prices it from a versioned table, tracks answer quality and alerts when cost climbs or quality drops.",
+  "stack": [
+   "Laravel 13",
+   "PHP 8.3",
+   "SQLite demo",
+   "Ingest API"
+  ],
+  "url": "https://llm-cost-quality-dashboard-abdallah-elhasanys-projects.vercel.app",
+  "repo": "https://github.com/abdallahelhasany/llm-cost-quality-dashboard",
+  "email": "admin@example.com",
+  "pw": "demo-password"
+ },
+ {
+  "n": 30,
+  "group": "Reliability and engineering quality",
+  "slug": "test-case-generator",
+  "title": "Test Case Generator",
+  "problem": "Turns an endpoint or form definition into valid, boundary, invalid and missing cases, exported as Markdown, CSV or a PHPUnit skeleton.",
+  "stack": [
+   "Laravel 13",
+   "PHP 8.3",
+   "SQLite demo",
+   "Tailwind"
+  ],
+  "url": "https://test-case-generator-abdallah-elhasanys-projects.vercel.app",
+  "repo": "https://github.com/abdallahelhasany/test-case-generator",
+  "email": null,
+  "pw": null
+ }
+]
