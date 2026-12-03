@@ -163,7 +163,8 @@ def build(L):
     # systems
     def login(p):
         if p['email'] and p['pw']: return f'<dt>{t["demo"]}</dt><dd class="mono" dir="ltr">{e(p["email"])}<br>{e(p["pw"])}</dd>'
-        m={'production-readiness-kit':t['nolog'],'test-case-generator':t['reglog'],'audit-log-package':t['readme']}
+        if p['slug'] in ('test-case-generator','mini-observability-platform'): return ''
+        m={'production-readiness-kit':t['nolog']}
         return f'<dt>{t["demo"]}</dt><dd>{m.get(p["slug"],t["shown"])}</dd>'
     def proj(p):
         img=(f'<img src="{pre}shots/{p["slug"]}.webp" width="1280" height="800" loading="lazy" alt="{e(p["title"])}">' if p['slug'] in have else f'<div class="pending" aria-hidden="true"><span>{num(p["n"])}</span></div>')

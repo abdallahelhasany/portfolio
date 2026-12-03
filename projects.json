@@ -11,7 +11,7 @@
    "SQLite demo",
    "MySQL-ready"
   ],
-  "url": "https://mini-workflow-engine-kappa.vercel.app",
+  "url": "https://mini-workflow-engine-demo.vercel.app",
   "repo": "https://github.com/abdallahelhasany/mini-workflow-engine",
   "email": "admin@example.com",
   "pw": "password"
@@ -28,7 +28,7 @@
    "SQLite demo",
    "MySQL-ready"
   ],
-  "url": "https://client-onboarding-workflow-self.vercel.app",
+  "url": "https://client-onboarding-workflow-demo.vercel.app",
   "repo": "https://github.com/abdallahelhasany/client-onboarding-workflow",
   "email": "sara@example.com",
   "pw": "password"
@@ -62,7 +62,7 @@
    "SQLite demo",
    "Arabic / English"
   ],
-  "url": "https://nl-to-workflow-draft-abdallah-elhasanys-projects.vercel.app",
+  "url": "https://nl-to-workflow-draft-demo.vercel.app",
   "repo": "https://github.com/abdallahelhasany/nl-to-workflow-draft",
   "email": "demo@workflow.test",
   "pw": "password"
@@ -96,7 +96,7 @@
    "MySQL-ready",
    "Arabic docs"
   ],
-  "url": "https://multi-tenant-saas-starter-abdallah-elhasanys-projects.vercel.app",
+  "url": "https://multi-tenant-saas-starter-demo.vercel.app",
   "repo": "https://github.com/abdallahelhasany/multi-tenant-saas-starter",
   "email": "layla@harbor.test",
   "pw": "password"
@@ -112,7 +112,7 @@
    "SQLite demo",
    "RBAC + ABAC"
   ],
-  "url": "https://laravel-authorization-lab-abdallah-elhasanys-projects.vercel.app",
+  "url": "https://laravel-authorization-lab.vercel.app",
   "repo": "https://github.com/abdallahelhasany/laravel-authorization-lab",
   "email": "aisha@example.com",
   "pw": "password"
@@ -128,10 +128,10 @@
    "Composer package",
    "Hash chain"
   ],
-  "url": "https://audit-log-package-abdallah-elhasanys-projects.vercel.app",
+  "url": "https://audit-log-package.vercel.app",
   "repo": "https://github.com/abdallahelhasany/audit-log-package",
-  "email": null,
-  "pw": null
+  "email": "mariam@example.test",
+  "pw": "password"
  },
  {
   "n": 9,
@@ -145,7 +145,7 @@
    "SQLite demo",
    "MySQL-ready"
   ],
-  "url": "https://secure-file-vault-xi.vercel.app",
+  "url": "https://secure-file-vault-demo.vercel.app",
   "repo": "https://github.com/abdallahelhasany/secure-file-vault",
   "email": "admin@vault.test",
   "pw": "password"
@@ -161,7 +161,7 @@
    "SQLite demo",
    "Audited"
   ],
-  "url": "https://feature-flags-service-abdallah-elhasanys-projects.vercel.app",
+  "url": "https://feature-flags-service-demo.vercel.app",
   "repo": "https://github.com/abdallahelhasany/feature-flags-service",
   "email": "admin@flags.test",
   "pw": "password"
@@ -195,7 +195,7 @@
    "MySQL and SQLite",
    "Simulated payments"
   ],
-  "url": "https://invoice-subscription-engine-abdallah-elhasanys-projects.vercel.app",
+  "url": "https://invoice-subscription-engine.vercel.app",
   "repo": "https://github.com/abdallahelhasany/invoice-subscription-engine",
   "email": "admin@billing.test",
   "pw": "password"
@@ -228,7 +228,7 @@
    "SQLite demo",
    "Arabic / English"
   ],
-  "url": "https://duplicate-lead-detector-abdallah-elhasanys-projects.vercel.app",
+  "url": "https://duplicate-lead-detector.vercel.app",
   "repo": "https://github.com/abdallahelhasany/duplicate-lead-detector",
   "email": "admin@example.test",
   "pw": "password"
@@ -245,7 +245,7 @@
    "SQLite demo",
    "MySQL-ready"
   ],
-  "url": "https://inventory-reservation-nu.vercel.app",
+  "url": "https://inventory-reservation-pro.vercel.app",
   "repo": "https://github.com/abdallahelhasany/inventory-reservation",
   "email": "admin@inventory.test",
   "pw": "password"
@@ -296,7 +296,7 @@
    "SQLite demo",
    "HMAC"
   ],
-  "url": "https://idempotent-webhook-receiver-abdallah-elhasanys-projects.vercel.app",
+  "url": "https://idempotent-webhook-receiver.vercel.app",
   "repo": "https://github.com/abdallahelhasany/idempotent-webhook-receiver",
   "email": "admin@example.com",
   "pw": "password"
@@ -312,7 +312,7 @@
    "SQLite / PostgreSQL / MySQL",
    "Operator dashboard"
   ],
-  "url": "https://api-rate-limiter-abuse-monitor-abdallah-elhasanys-projects.vercel.app",
+  "url": "https://api-rate-limiter-abuse-monitor.vercel.app",
   "repo": "https://github.com/abdallahelhasany/api-rate-limiter-abuse-monitor",
   "email": "admin@example.com",
   "pw": "password"
@@ -328,7 +328,7 @@
    "PHP 8.3",
    "SQLite demo"
   ],
-  "url": "https://qr-attendance-silk-omega.vercel.app",
+  "url": "https://qr-attendance-pro.vercel.app",
   "repo": "https://github.com/abdallahelhasany/qr-attendance",
   "email": "teacher@qrattendance.test",
   "pw": "password"
@@ -362,7 +362,7 @@
    "SQLite demo",
    "Pluggable model driver"
   ],
-  "url": "https://ai-support-assistant-abdallah-elhasanys-projects.vercel.app",
+  "url": "https://ai-support-assistant-bot.vercel.app",
   "repo": "https://github.com/abdallahelhasany/ai-support-assistant",
   "email": "admin@harborhosting.test",
   "pw": "demo-password"
@@ -379,7 +379,7 @@
    "SQLite demo",
    "BM25-style ranking"
   ],
-  "url": "https://knowledge-base-search-abdallah-elhasanys-projects.vercel.app",
+  "url": "https://knowledge-base-search-demo.vercel.app",
   "repo": "https://github.com/abdallahelhasany/knowledge-base-search",
   "email": "sara@example.test",
   "pw": "password"
@@ -396,7 +396,7 @@
    "SQLite demo",
    "MySQL-ready"
   ],
-  "url": "https://ai-ticket-classifier-abdallah-elhasanys-projects.vercel.app",
+  "url": "https://ai-ticket-classifier-demo.vercel.app",
   "repo": "https://github.com/abdallahelhasany/ai-ticket-classifier",
   "email": "admin@example.test",
   "pw": "password"
@@ -413,7 +413,7 @@
    "SQLite demo",
    "Vite"
   ],
-  "url": "https://meeting-action-extractor-abdallah-elhasanys-projects.vercel.app",
+  "url": "https://meeting-action-extractor-demo.vercel.app",
   "repo": "https://github.com/abdallahelhasany/meeting-action-extractor",
   "email": "demo@example.com",
   "pw": "password"
@@ -447,7 +447,7 @@
    "SQLite demo",
    "MySQL-ready"
   ],
-  "url": "https://mini-observability-platform-abdallah-elhasanys-projects.vercel.app",
+  "url": "https://mini-observability-platform.vercel.app",
   "repo": "https://github.com/abdallahelhasany/mini-observability-platform",
   "email": "admin@example.test",
   "pw": null
@@ -464,7 +464,7 @@
    "SQLite demo",
    "MySQL-ready"
   ],
-  "url": "https://scheduled-jobs-dashboard-psi.vercel.app",
+  "url": "https://scheduled-jobs-dashboard-demo.vercel.app",
   "repo": "https://github.com/abdallahelhasany/scheduled-jobs-dashboard",
   "email": "admin@example.test",
   "pw": "password"
@@ -481,7 +481,7 @@
    "SQLite demo",
    "Ingest API"
   ],
-  "url": "https://llm-cost-quality-dashboard-abdallah-elhasanys-projects.vercel.app",
+  "url": "https://llm-cost-quality-dashboard.vercel.app",
   "repo": "https://github.com/abdallahelhasany/llm-cost-quality-dashboard",
   "email": "admin@example.com",
   "pw": "demo-password"
@@ -498,7 +498,7 @@
    "SQLite demo",
    "Tailwind"
   ],
-  "url": "https://test-case-generator-abdallah-elhasanys-projects.vercel.app",
+  "url": "https://test-case-generator-demo.vercel.app",
   "repo": "https://github.com/abdallahelhasany/test-case-generator",
   "email": null,
   "pw": null
