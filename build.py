@@ -152,7 +152,7 @@ def build(L):
         tag=f'<span class="eyebrow">{X(f["tag"])}</span>' if f['tag'] else ''
         pts=''.join(f'<li>{X(x)}</li>' for x in f['pts'])
         if IDS[i]=='rox':
-            stage=f'<div class="stage"><div class="media empty"><span>{t["private"]}</span></div></div>'
+            stage=f'<div class="stage"><div class="media logo"><img src="{pre}flag/rox-logo.webp" width="720" height="720" loading="lazy" alt="Ro-X logo"></div></div>'
         else:
             stage=f'<div class="stage"><div class="media" data-cursor="{"افتح" if R else "Open"}"><img src="{pre}flag/{IDS[i]}-d.webp" width="1440" height="900" loading="lazy" alt="{e(t["names"][i])}"></div><div class="phone"><img src="{pre}flag/{IDS[i]}-m.webp" width="390" height="844" loading="lazy" alt=""></div></div>'
         stk=["Laravel, MySQL, Redis, Docker, n8n","Laravel, Next.js, MySQL, Redis, Docker","Laravel, Next.js, MySQL, Redis","Next.js, React Three Fiber, GSAP"][i]
