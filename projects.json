@@ -450,7 +450,7 @@
   "url": "https://mini-observability-platform.vercel.app",
   "repo": "https://github.com/abdallahelhasany/mini-observability-platform",
   "email": "admin@example.test",
-  "pw": null
+  "pw": "demo-password"
  },
  {
   "n": 28,
@@ -500,7 +500,7 @@
   ],
   "url": "https://test-case-generator-demo.vercel.app",
   "repo": "https://github.com/abdallahelhasany/test-case-generator",
-  "email": null,
-  "pw": null
+  "email": "demo@example.com",
+  "pw": "demo-password"
  }
 ]
