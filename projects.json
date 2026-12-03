@@ -62,7 +62,7 @@
    "SQLite demo",
    "Arabic / English"
   ],
-  "url": "https://nl-to-workflow-draft-demo.vercel.app",
+  "url": "https://nl-to-workflow-draft.vercel.app",
   "repo": "https://github.com/abdallahelhasany/nl-to-workflow-draft",
   "email": "demo@workflow.test",
   "pw": "password"
