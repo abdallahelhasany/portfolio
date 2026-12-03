@@ -122,7 +122,12 @@ def build(L):
     def w(name,body): open(('site/ar/' if R else 'site/')+name+'.html','w').write(body)
     F=t['F']
     # home
-    feat=''.join(f'<a href="work.html#{IDS[i]}" data-img="{pre}flag/{IDS[i]}-d.webp" data-cursor="{"افتح" if R else "Open"}"><span class="no">{num(i+1)}</span><h3>{X(t["names"][i])}</h3><p>{X(F[i]["sub"])}.<br>{stackh(["Laravel, MySQL, Redis, Docker, n8n","Laravel, Next.js, MySQL, Redis, Docker","Laravel, Next.js, MySQL, Redis","Next.js, React Three Fiber, GSAP"][i])}</p><span class="go" aria-hidden="true">{"&#8598;" if R else "&#8599;"}</span></a>' for i in range(4))
+    def fdesc(i):
+        if i==3: return FEATDESC[bool(R)][3].replace('3D','<bdi dir="ltr">3D</bdi>')
+        return X(F[i]['sub'])
+    FEATDESC={False:{3:'Agency site with real-time 3D scenes and scroll-driven motion'},True:{3:'موقع الوكالة بمشاهد 3D حقيقية وحركة مبنية على السكرول'}}
+    FEATDESC={k:{i:v for i,v in d.items()} for k,d in FEATDESC.items()}
+    feat=''.join(f'<a href="work.html#{IDS[i]}" data-img="{pre}flag/{IDS[i]}-d.webp" data-cursor="{"افتح" if R else "Open"}"><span class="no">{num(i+1)}</span><h3>{X(t["names"][i])}</h3><p>{fdesc(i)}.<br>{stackh(["Laravel, MySQL, Redis, Docker, n8n","Laravel, Next.js, MySQL, Redis, Docker","Laravel, Next.js, MySQL, Redis","Next.js, React Three Fiber, GSAP"][i])}</p><span class="go" aria-hidden="true">{"&#8598;" if R else "&#8599;"}</span></a>' for i in range(4))
     groups=[];[groups.append(p['group']) for p in P if p['group'] not in groups]
     chl=''.join(f'<li><a href="systems.html#c{i+1}"><span>{t["chapters"][i]}</span><em>{num(sum(1 for p in P if p["group"]==g)).lstrip("٠0") or num(0)}</em></a></li>' for i,g in enumerate(groups))
     marq=''.join(f'<span>{w_}</span>' for w_ in ["PHP","Laravel","REST APIs","Sanctum","RBAC","MySQL","Redis","Next.js","React","Docker","Nginx","Cloudflare","n8n"])
