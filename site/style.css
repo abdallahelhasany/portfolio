@@ -251,3 +251,4 @@ html[lang=ar] .skip{left:auto;right:-999px}html[lang=ar] .skip:focus{left:auto;r
 
 .media.logo{position:relative;background:#fef7e7;border-color:var(--line)}
 .media.logo img{position:absolute;inset:0;margin:auto;height:74%;width:auto;aspect-ratio:1;object-fit:contain;display:block}
+@media(min-width:900px){.media.logo{aspect-ratio:21/9}.media.logo img{height:70%}}
