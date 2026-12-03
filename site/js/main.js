@@ -144,7 +144,7 @@ if(fine){
   }
 }else{var g=document.querySelector('.glow');if(g)gsap.set(g,{x:innerWidth*.7,y:innerHeight*.35})}
 
-var hd=document.querySelector('.hdr'),ly=0;ScrollTrigger.create({start:0,end:'max',onUpdate:function(self){var y=self.scroll();hd.classList.toggle('solid',y>8);if(y>140&&y>ly+4)hd.classList.add('hide');else if(y<ly-4||y<140)hd.classList.remove('hide');ly=y}});
+var hd=document.querySelector('.hdr'),ly=0;function hdUp(){var y=window.pageYOffset||document.documentElement.scrollTop;hd.classList.toggle('solid',y>8);if(y>140&&y>ly+4)hd.classList.add('hide');else if(y<ly-4||y<140)hd.classList.remove('hide');ly=y}window.addEventListener('scroll',hdUp,{passive:true});window.addEventListener('load',hdUp);hdUp();
 window.addEventListener('load',function(){ScrollTrigger.refresh()});
 window.__ok=1;
 boot();

@@ -272,3 +272,9 @@ html[lang=ar] .cover .c-top b{font-family:'IBM Plex Sans Arabic',sans-serif}
 .proj a.media,.proj a.media:hover{text-decoration:none;color:inherit}.featwrap{grid-template-columns:minmax(0,1fr) minmax(300px,36%)}
 @media(max-width:700px){.cover{aspect-ratio:auto;min-height:250px;gap:34px}}
 .hdr.solid{background:#F2EFE7;-webkit-backdrop-filter:none;backdrop-filter:none}
+.feat h3{white-space:nowrap;font-size:clamp(24px,2.9vw,46px)}
+.feat a>h3{min-width:0}
+@media(max-width:900px){.feat h3{font-size:clamp(28px,7vw,40px)}.feat p{max-width:none}}
+@media(max-width:700px){.feat a{grid-template-columns:44px minmax(0,1fr) 28px;gap:10px 14px}.feat p{grid-column:1/-1;grid-row:2;max-width:34em;font-size:15px;line-height:1.6}}
+@media(max-width:700px){.feat a>.no{grid-column:1;grid-row:1}.feat a>h3{grid-column:2;grid-row:1}.feat a>.go{grid-column:3;grid-row:1}.feat a>p{grid-column:1/-1;grid-row:2;margin-top:6px}}
+@media(max-width:900px){.featwrap{grid-template-columns:minmax(0,1fr)}}
