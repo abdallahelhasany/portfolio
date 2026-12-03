@@ -140,7 +140,7 @@ def build(L):
         else: eb,h,sub,btn,play,by,close,openig="Content","Tech, <em>on camera.</em>","Short videos in Arabic on software, AI and building products.","Follow on Instagram","Play","From Electro","Close","Open on Instagram"
         cards=''.join(f'<button class="reel" type="button" data-reel="{e(r["url"])}" aria-label="{play}: {e(r["title"])}"><span class="rthumb"><img src="{pre}{r["thumb"]}" alt="" loading="lazy" width="360" height="640"><span class="rplay" aria-hidden="true"></span></span><span class="rcap" dir="rtl" lang="ar">{e(r["title"])}</span>'+(f'<span class="rby">{by}</span>' if r.get("by") else '')+'</button>' for r in REELS)
         return (f'<section class="sec reels" id="content"><div class="sec-h"><div><p class="eyebrow fade">{eb}</p><h2 data-split>{h}</h2><p class="rsub fade">{sub}</p></div><a class="btn fade" href="{IG}" target="_blank" rel="noopener">{btn} <span aria-hidden="true">{arrow}</span></a></div>'
-         f'<div class="rrow" role="list">{cards}</div></section>'
+         f'<div class="rrow{" few" if len(REELS)<=4 else ""}" role="list">{cards}</div></section>'
          f'<div class="rbox" id="rbox" hidden role="dialog" aria-modal="true" aria-label="Instagram"><div class="rin"><button class="rclose" type="button" aria-label="{close}">&times;</button><iframe title="Instagram" allow="autoplay; encrypted-media; fullscreen" allowfullscreen loading="lazy"></iframe><a class="ropen" href="{IG}" target="_blank" rel="noopener">{openig} <span aria-hidden="true">{arrow}</span></a></div></div>')
     home=head(0)+f'''<div class="intro" aria-hidden="true"><div><span class="n">{NAME[L]}</span><span class="bar"></span></div></div>
 {hdr("index.html")}<main id="main">

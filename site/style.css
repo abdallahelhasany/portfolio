@@ -309,3 +309,5 @@ html[lang=ar] .rby{font-family:var(--ar);letter-spacing:0;text-transform:none;fo
 .ropen:hover{color:var(--sage)}
 @media(max-width:700px){.reel{flex-basis:44vw}.rcap{font-size:16px}}
 .rcap{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.rrow.few .reel{flex-basis:clamp(150px,22vw,300px)}
+@media(max-width:700px){.rrow.few .reel{flex-basis:44vw}}
