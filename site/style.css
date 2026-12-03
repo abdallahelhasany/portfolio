@@ -278,3 +278,4 @@ html[lang=ar] .cover .c-top b{font-family:'IBM Plex Sans Arabic',sans-serif}
 @media(max-width:700px){.feat a{grid-template-columns:44px minmax(0,1fr) 28px;gap:10px 14px}.feat p{grid-column:1/-1;grid-row:2;max-width:34em;font-size:15px;line-height:1.6}}
 @media(max-width:700px){.feat a>.no{grid-column:1;grid-row:1}.feat a>h3{grid-column:2;grid-row:1}.feat a>.go{grid-column:3;grid-row:1}.feat a>p{grid-column:1/-1;grid-row:2;margin-top:6px}}
 @media(max-width:900px){.featwrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.feat a{grid-template-columns:30px minmax(0,1fr) 24px;gap:10px 10px}.feat h3{font-size:clamp(20px,6.3vw,28px)}}
